@@ -11,11 +11,10 @@ USBフロッピーディスクドライブ(Windows標準ドライバーで動作
 
 動作確認済USBフロッピーディスクドライブ
 
-東芝 PA2680U 1DD使用可 (OEM元 Y-E DATA USB Floppy Drive (VID:0x057B PID:0x0000))
-オウルテック 1DD使用可 OWL-702EFD-U2 2倍速 (OEM元 Y-E DATA USB Floppy Drive (VID:0x057B PID:0x0000))
+東芝 PA2680U 1DD使用可 (OEM元 Y-E DATA 8U10 (VID:0x057B PID:0x0000))
+オウルテック OWL-702EFD-U2 2倍速 1DD使用可 (OEM元 Y-E DATA 8U12 (VID:0x057B PID:0x0000))
 NEC FD-05PUB 1DD使用不可 (OEM元 TEAC FD-05PUB (VID:0x0644 PID:0x0000))
-
-※私の個体固有の不具合かもしれませんがFD-05PUBは偶にメディア挿入を検出出来ない状態に陥る事があるようです。
+シャープ CE-FD05 1DD使用不可 (OEM元 ミツミ電機 D353FUE)
 
 近年流通しているTEAC FD-05PUBによく似た中国製ドライブは2DDディスクが使えない粗悪品でしたご注意ください。
 本物のTEAC FD-05PUBマレーシア製とのことです。
